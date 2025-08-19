@@ -1,0 +1,115 @@
+/* Josh's Custom CSS Reset https://www.joshwcomeau.com/css/custom-css-reset/ */
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        interpolate-size: allow-keywords;
+    }
+}
+
+body {
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+img, picture, video, canvas, svg {
+    display: block;
+    max-width: 100%;
+}
+
+input, button, textarea, select {
+    font: inherit;
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+    overflow-wrap: break-word;
+}
+
+p {
+    text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+    text-wrap: balance;
+}
+
+#root, #__next {
+    isolation: isolate;
+}
+
+
+body {
+    --primary-color: #14213d;
+    --scdn-color: #fca311;
+    --third-color: #000000;
+    --bg-color: #e5e5e5;
+    --text-color: #ffffff;
+}
+
+.header {
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    position: relative;
+}
+
+.true-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px 40px;
+}
+
+.btn {
+    background-color: transparent;
+    border: none;
+    color: var(--text-color);
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.span {
+    background-color: transparent;
+}
+
+.dropdown-menu {
+    position: absolute;
+    background-color: var(--scdn-color);
+    color: var(--third-color);
+    top: 90px;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    max-height: fit-content;
+    transition: max-height .4s;
+}
+
+
+.hidden {
+    max-height: 0px;
+    transition: max-height .4s;
+}
+
+.content {
+    margin: 20px;
+}
+
+.active {
+    background-color: var(--scdn-color);
+}
+
+.main {
+    background-color: var(--bg-color);
+    padding: 20px;
+    line-height: 1.5;
+}
